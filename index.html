@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MelodyFlow - Zenei Ajánló</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="kepek/icon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo" data-page="home">
+                <div class="logo-icon">♪</div>
+                <span>MelodyFlow</span>
+            </a>
+            
+            <div class="nav-container">
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-link active" data-page="home">Főoldal</a></li>
+                    <li><a href="#" class="nav-link" data-page="login">Bejelentkezés</a></li>
+                    <li><a href="#" class="nav-link" data-page="protected" id="protected-link">Playlistek</a></li>
+                    <li><a href="#" class="nav-link" id="logout-link">Kijelentkezés</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home" class="page active">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1>Fedezd fel a zenék világát</h1>
+                    <p class="hero-subtitle">A legfrissebb slágerek és személyre szabott zenei ajánlások egy helyen. Csatlakozz közösségünkhöz, és találd meg a számodra tökéletes zenét.</p>
+                    <p>Platformunkon naprakész playlisteket találsz különböző műfajokból, a pop legújabb sikereiitől a rock klasszikusokig. Minden zene szerető számára kínálunk valami különlegest.</p>
+                </div>
+            </div>
+
+            <h2>Aktuális Vezető Slágerek</h2>
+            <div class="songs-grid" id="top-songs"></div>
+        </section>
+
+        <section id="login" class="page">
+            <h1>Bejelentkezés</h1>
+            <div class="auth-container">
+                <div class="auth-card">
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="username" class="form-label">Felhasználónév</label>
+                            <input type="text" id="username" class="form-input" placeholder="Add meg a felhasználóneved" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password" class="form-label">Jelszó</label>
+                            <input type="password" id="password" class="form-input" placeholder="Add meg a jelszavad" required>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Bejelentkezés</button>
+                    </form>
+                    
+                    <div class="error-message" id="error-message">
+                        Hibás felhasználónév vagy jelszó!
+                    </div>
+                    
+                    <div class="demo-credentials">
+                        <p class="demo-title">Demo hozzáférés:</p>
+                        <ul class="credential-list">
+                            <li><span class="credential-badge">zoe</span> jelszó: zoe123</li>
+                            <li><span class="credential-badge">marcell</span> jelszó: marcell123</li>
+                            <li><span class="credential-badge">luna</span> jelszó: luna123</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="protected" class="page">
+            <div class="welcome-header">
+                <h2 id="welcome-message">Üdvözöljük a MelodyFlow-on!</h2>
+                <p class="welcome-text">Fedezd fel személyre szabott playlist ajánlásainkat</p>
+            </div>
+
+            <h2>Ajánlott Playlistek</h2>
+            <div class="playlists-grid" id="playlist-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="footer-text">© <span id="current-year"></span> MelodyFlow - Minden jog fenntartva</p>
+            <p class="footer-text">Ez egy demo weboldal, amely HTML5, CSS3 és JavaScript technológiákat használ</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
